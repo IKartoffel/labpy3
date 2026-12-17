@@ -1,0 +1,32 @@
+{
+  "format_version": 1,
+  "items": [
+    {
+      "item_id": "A-101",
+      "name": "Лекционная 101",
+      "category": "lecture",
+      "year": 2015,
+      "capacity": 120,
+      "building": "Главный",
+      "has_projector": true
+    },
+    {
+      "item_id": "B-202",
+      "name": "Лаборатория физики",
+      "category": "lab",
+      "year": 2019,
+      "capacity": 30,
+      "building": "Лабораторный",
+      "has_projector": true
+    },
+    {
+      "item_id": "C-303",
+      "name": "Семинарская 303",
+      "category": "seminar",
+      "year": 2021,
+      "capacity": 25,
+      "building": "Гуманитарный",
+      "has_projector": false
+    }
+  ]
+}
